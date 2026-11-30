@@ -1,3 +1,5 @@
 .venv/
 lab1/.venv/
 *.pdf
+*.wav
+__pycache__/
