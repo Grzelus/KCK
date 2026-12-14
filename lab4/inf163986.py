@@ -8,11 +8,21 @@ from scipy.linalg import solve_toeplitz
 
 warnings.filterwarnings("ignore")
 
+#=======================================================================
+
+# Wymagane: numpy, scipy
+# Uruchomienie: python inf163986.py plik.wav
+
+#=======================================================================
+
 # Progi przedziałów częstotliwości podstawowej f0 (Hz)
 MALE_MAX_HZ = 165.0
 FEMALE_MIN_HZ = 180.0
 # Próg średniej częstotliwości formantów F1-F3 (Hz) dla strefy niepewnej
 FORMANT_THRESHOLD_HZ = 1550.0
+# Maksymalna liczba przejść przez zero na sekundę dla ramki dźwięcznej
+ZCR_MAX_PER_SEC = 8820.0
+
 
 
 def load_mono_audio(filepath: str):
